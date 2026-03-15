@@ -1,0 +1,11 @@
+{
+  "name": "blog-formatter",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "start": "ELECTRON_RUN_AS_NODE= electron ."
+  },
+  "devDependencies": {
+    "electron": "^33.0.0"
+  }
+}

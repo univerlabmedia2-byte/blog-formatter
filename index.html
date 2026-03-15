@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>블로그 서식 복사기</title>
+  <link rel="stylesheet" href="https://uicdn.toast.com/editor/latest/toastui-editor.min.css" />
+  <link rel="stylesheet" href="https://uicdn.toast.com/tui-color-picker/latest/tui-color-picker.min.css" />
+  <link rel="stylesheet" href="https://uicdn.toast.com/editor-plugin-color-syntax/latest/toastui-editor-plugin-color-syntax.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="app-header">
+      <h1>블로그 서식 복사기</h1>
+      <p class="subtitle">Markdown을 입력하면 네이버 블로그에 붙여넣기 가능한 서식으로 변환합니다</p>
+    </header>
+
+    <div class="toolbar">
+      <span id="charCount" class="char-count">0자</span>
+      <div class="actions">
+        <button id="copyHtmlBtn" class="btn-primary">서식 포함 복사 (네이버용)</button>
+        <button id="copyTextBtn" class="btn-text">텍스트만 복사</button>
+      </div>
+    </div>
+
+    <div id="editor"></div>
+
+    <section class="instructions">
+      <h3>사용 방법</h3>
+      <ol>
+        <li>왼쪽(Markdown) 또는 오른쪽(WYSIWYG)에서 글을 작성합니다</li>
+        <li><strong>"서식 포함 복사"</strong> 버튼을 클릭합니다</li>
+        <li>네이버 블로그 글쓰기에서 <strong>Ctrl+V</strong> (Mac: Cmd+V)로 붙여넣기합니다</li>
+      </ol>
+    </section>
+  </div>
+
+  <!-- 순서 중요: color-picker → editor → plugin → renderer -->
+  <script src="https://uicdn.toast.com/tui-color-picker/latest/tui-color-picker.min.js"></script>
+  <script src="https://uicdn.toast.com/editor/latest/toastui-editor-all.min.js"></script>
+  <script src="https://uicdn.toast.com/editor-plugin-color-syntax/latest/toastui-editor-plugin-color-syntax.min.js"></script>
+  <script src="renderer.js"></script>
+</body>
+</html>
